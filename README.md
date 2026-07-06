@@ -216,7 +216,7 @@ It generates:
 
 ## 👨‍💻 Developer
 
-**Kami Khan**
+**Kami2628**
 
 Machine Learning Project
 Clinical Disease Diagnostics Engine
